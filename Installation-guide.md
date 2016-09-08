@@ -35,7 +35,7 @@ Since Exode use Kivy for it's Graphic User Interface, you need to install kivy t
 $ pip3 install -I Cython==0.23
 $ USE_OSX_FRAMEWORKS=0 pip3 install kiv
 ```
-#### Linux Ubuntu (for other distribution, please follow this [link](https://kivy.org/docs/installation/installation-linux.html)
+#### Linux Ubuntu (for other distributions, please follow this [link](https://kivy.org/docs/installation/installation-linux.html))
 
 ```
 $ sudo add-apt-repository ppa:kivy-team/kivy
