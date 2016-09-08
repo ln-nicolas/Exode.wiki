@@ -26,8 +26,10 @@ Since Exode use Kivy for it's Graphic User Interface, you need to install kivy t
 #### OSX with [homebrew](http://brew.sh/)
 
 1. Install the requirements using homebrew:
-```$ brew install sdl2 sdl2_image sdl2_ttf sdl2_mixer gstreamer````
+
+```$ brew install sdl2 sdl2_image sdl2_ttf sdl2_mixer gstreamer```
 2. Install cython 0.23 and kivy using pip (make sure to set the env variable USE_OSX_FRAMEWORKS=0, command varies by shell):
+
 ```
 $ pip3 install -I Cython==0.23
 $ USE_OSX_FRAMEWORKS=0 pip3 install kiv
