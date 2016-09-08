@@ -23,7 +23,7 @@ First of all, we have to load Exode on the device.
 
 Since Exode use Kivy for it's Graphic User Interface, you need to install kivy to be able to use GUI.
 
-### OSX with [homebrew](http://brew.sh/)
+#### OSX with [homebrew](http://brew.sh/)
 
 1. Install the requirements using homebrew:
 
@@ -35,7 +35,7 @@ Since Exode use Kivy for it's Graphic User Interface, you need to install kivy t
 $ pip3 install -I Cython==0.23
 $ USE_OSX_FRAMEWORKS=0 pip3 install kiv
 ```
-### Linux Ubuntu (for other distribution, please follow this [link](https://kivy.org/docs/installation/installation-linux.html)
+#### Linux Ubuntu (for other distribution, please follow this [link](https://kivy.org/docs/installation/installation-linux.html)
 
 ```
 $ sudo add-apt-repository ppa:kivy-team/kivy
@@ -43,7 +43,7 @@ $ sudo apt-get update
 $ sudo apt-get install python3-kivy
 ```
 
-### Windows
+#### Windows
 
 ```
 python3 -m pip3 install docutils pygments pypiwin32 kivy.deps.sdl2 kivy.deps.glew
