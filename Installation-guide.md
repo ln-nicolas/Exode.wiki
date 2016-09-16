@@ -6,7 +6,6 @@ Requirement :
 
 ## Board installation 
 
-First of all, we have to load Exode on the device.
 1. Open Arduino Software and install Exode with the Library Manager. 
 
 <p align="left"><img src="https://github.com/sne3ks/Exode/blob/master/img/installation.gif"></p>
