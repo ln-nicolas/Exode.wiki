@@ -8,6 +8,22 @@ Requirement :
 
 1. Open the Arduino Software and install Exode with the Library Manager. 
 
+2. Copy and past this basic code, then build and load on your board. 
+```c
+#include <Exode.h>
+#include <exode_set.h>
+
+void setup() {
+  _exode.setup();
+  load_exode_instructions(0);
+}
+
+void loop() {
+  // Enjoy it !
+ _exode.run();
+}
+```
+
 <p align="left"><img src="https://github.com/sne3ks/Exode/blob/master/img/installation.gif"></p>
 
 
