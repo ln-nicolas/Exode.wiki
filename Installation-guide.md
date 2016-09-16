@@ -6,7 +6,7 @@ Requirement :
 
 ## Board installation 
 
-1. Open Arduino Software and install Exode with the Library Manager. 
+1. Open the Arduino Software and install Exode with the Library Manager. 
 
 <p align="left"><img src="https://github.com/sne3ks/Exode/blob/master/img/installation.gif"></p>
 
