@@ -7,13 +7,10 @@ Requirement :
 ## Board installation 
 
 First of all, we have to load Exode on the device.
+1. Open Arduino Software and install Exode with the Library Manager. 
 
-1. Download [ExodeArduinoCore](https://github.com/sne3ks/ExodeArduinoCore) sources 
-     **or** ```git clone https://github.com/sne3ks/ExodeArduinoCore.git```
+<p align="left"><img src="https://github.com/sne3ks/Exode/blob/master/img/installation.gif"></p>
 
-2. Open Arduino Software.
-
-3. Open ```ExodeArduinoCore\main\main.ino```, verify and load the code on your board
 
 ## Basic installation
 
